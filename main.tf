@@ -1,5 +1,5 @@
 module "aws_vpc_with_k3s" {
-  source = "git::https://github.com/aumthakkar/aws-vpc-with-k3s-dec26-.git"
+  source = "git::https://github.com/aumthakkar/aws-vpc-with-k3s-dec26.git"
 
   vpc_cidr_block = "10.100.0.0/16"
   vpc_region     = "eu-north-1"
