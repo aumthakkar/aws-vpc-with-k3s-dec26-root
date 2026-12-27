@@ -21,7 +21,7 @@ module "aws_vpc_with_k3s" {
   db_name = var.db_name
 
   db_engine         = "mysql"
-  db_engine_version = "8.0.45"
+  db_engine_version = "8.0.46"
 
   db_user     = var.db_user
   db_password = var.db_password
